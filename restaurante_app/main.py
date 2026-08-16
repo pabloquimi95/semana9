@@ -29,9 +29,9 @@ def pedir_precio(mensaje: str) -> float:
 
 
 def mostrar_menu() -> None:
-    print("\n========================================")
-    print("        SISTEMA DE RESTAURANTE")
-    print("========================================")
+    print("\n=============================================")
+    print("  SISTEMA DE RESTAURANTE CASA BONITA")
+    print("=============================================")
     for numero, descripcion in OPCIONES_MENU:
         print(f"{numero}. {descripcion}")
 
